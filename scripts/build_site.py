@@ -246,7 +246,7 @@ def page_about():
 <div class="page-head"><h1>데이터 설명</h1><p>정보의 출처와 한계</p></div>
 <h2 class="group-title">📚 출처</h2><p class="lead">한국토지주택공사 ‘전국 LH아파트 단지 정보’(공공데이터포털 15080989)를 사용했습니다. 단지코드, 단지명, 세대수, 동수, 임대유형, 주택유형, 주소, 준공일, 입주지정기간, 지역본부를 반영했고 주소가 없거나 세대수가 0인 항목, 기존주택 전세임대는 제외해 {len(A):,}곳을 담았습니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">{NOTE} 준공일이 비어 있는 단지는 입주 지정 시작 연도로 연도 분류를 했습니다. 임대료·입주 자격·모집 일정은 제공하지 않습니다.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "데이터 설명 — 출처와 한계", "우아임대 데이터 출처(한국토지주택공사 단지 정보)와 한계를 공개합니다.", body, None, [("홈", "/"), ("데이터 설명", "/about/")]), "0.5")
 
@@ -256,7 +256,7 @@ def page_privacy():
 <p class="lead">우아임대(wooaimdae.wooahouse.com, 이하 “서비스”)는 회원가입·로그인을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다.</p>
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 25일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아임대 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
